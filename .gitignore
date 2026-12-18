@@ -1,0 +1,24 @@
+# Dependencias
+node_modules/
+
+# Compilación
+dist/
+
+# Base de datos local
+tasks.sqlite
+tasks.sqlite-*
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+
+# Entorno y sistema
+.env
+.env.local
+.DS_Store
+Thumbs.db
+
+# Editores
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.log
